@@ -38,8 +38,13 @@ int main(void)
     while (cm > 0)
     {
         feet = cm / cmpf;
-        inches = (cm - )
+        inches = (cm - feet * cmpf) / cmpi;
+        printf("%.1f = %d feet, %.1f inches\n", cm, feet, inches);
+        printf("다음 키를 입력하시오 (<= 0 이면 프로그램 종료) : ");
+        scanf("%f", &cm);
     }
+    printf("종료\n");
+    return 0;
 }
 */
 
