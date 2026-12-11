@@ -21,3 +21,25 @@ int main(void)
     printf("안녕!\n");
     return 0;
 }
+
+/*
+<다른 풀이> 
+#include <stdio.h>
+
+int main(void)
+{
+    const float cmpf = 30.48; // 센티미터 당 피트
+    const float cmpi = 2.54; // 센티미터 당 인치
+    float cm, inches;
+    int feet;
+
+    printf("키를 센티미터 단위로 입력하시오 : ");
+    scanf("%f", &cm);
+    while (cm > 0)
+    {
+        feet = cm / cmpf;
+        inches = (cm - )
+    }
+}
+*/
+
