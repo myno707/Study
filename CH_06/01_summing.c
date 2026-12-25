@@ -4,6 +4,9 @@
 int main(void)
 {
     long num;
-    long sum = 0L;
-    
+    long sum = 0L;    /* sum을 0으로 초기화한다 */
+    int status;
+
+    printf("합을 구할 정수를 하나 입력하시오");
+    printf("(끝내려면 q) ");
 }
