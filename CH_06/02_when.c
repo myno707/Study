@@ -12,5 +12,9 @@ int main(void)
         printf("이제 n = %d\n", n);
     }
     printf("루프가 끝났다.\n");
+<<<<<<< HEAD
+=======
+
+>>>>>>> 9cff319a4c14b9e5d4f78cf6885ae38b85d7a3c3
     return 0;
 }
