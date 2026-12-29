@@ -24,11 +24,11 @@ int main(void)
 
 double power(double n, int p)    // 함수 정의
 {
-    double pow = 1;
+    // double pow = 1;
     int i;
 
-    for (i = 1; i <= p; i++)
-        pow *= n;
+    for (i = 1; i < p; i++)
+        n *= n;
 
-    return pow;              // pow의 값을 리턴한다.
+    return n;              // pow의 값을 리턴한다.
 }
