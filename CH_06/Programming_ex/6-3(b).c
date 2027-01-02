@@ -2,8 +2,7 @@
 
 int main(void)
 {
-    const int SIZE = 26;
-    char lets[SIZE] = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    char lets[26] = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
     int row, col;
 
     for (col = 5; col >= 0; col--)
