@@ -1,5 +1,4 @@
 #include <stdio.h>
-#define COLS 6
 
 int main(void)
 {
@@ -7,8 +6,12 @@ int main(void)
     char lets[SIZE] = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
     int row, col;
 
-    for (col = 0; col < COLS; col++)
+    for (col = 5; col >= 0; col--)
     {
-        
+        for (row = 5; row >= col; row--)
+            printf("%c", lets[row]);
+        printf("\n");
     }
+
+    return 0;
 }
